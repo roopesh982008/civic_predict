@@ -1,0 +1,10 @@
+{
+  "name": "CivicPredict",
+  "short_name": "CivicPredict",
+  "description": "Predictive Public Infrastructure Maintenance portal for citizens, field engineers, and municipal officers.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0b3b5b",
+  "icons": []
+}

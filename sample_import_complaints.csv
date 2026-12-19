@@ -1,0 +1,6 @@
+category,title,description,lat,lng,severity,status,created_at
+streetlight,Pole dark near metro feeder,Streetlight went out two nights in a row near bus stop.,12.9729,77.6408,4.0,submitted,2026-12-10T18:30:00Z
+pothole,Deep pothole outside bakery,Motorcyclists swerving due to sunken asphalt crater.,12.9614,77.6378,4.5,assigned,2026-12-11T09:15:00Z
+drain,Drain grate overflowing after rain,Blocked with plastic bags near market entrance.,12.9704,77.6435,4.2,submitted,2026-12-12T14:00:00Z
+streetlight,Flickering LED head,Lamp blinks rapidly after 8 PM.,12.9752,77.6421,2.5,resolved,2026-11-28T20:00:00Z
+drain,Silt buildup slowing outflow,Standing water stays for 3 hours after drizzle.,12.9798,77.6501,3.5,in_progress,2026-12-14T11:45:00Z
